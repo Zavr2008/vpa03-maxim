@@ -1,0 +1,13 @@
+Релизы проекта Asterisk c:  https://api.github.com/repos/asterisk/asterisk/releases
+URL: https://api.github.com/repos/asterisk/asterisk/releases?per_page=5
+Статус-код: 200
+Последний выпуск Asterisk: certified-22.8-cert6
+Дата публикации: 2026-11-20
+Страница выпуска: https://github.com/asterisk/asterisk/releases/tag/certified-22.8-cert6
+
+Пять последних выпусков:
+ - certified-22.8-cert6 2026-11-20
+ - certified-20.7-cert13 2026-11-20
+ - 24.0.0 2026-11-05
+ - 23.6.0 2026-11-05
+ - 22.12.0 2026-11-05
